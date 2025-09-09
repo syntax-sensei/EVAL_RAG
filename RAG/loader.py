@@ -2,6 +2,9 @@ from langchain_community.document_loaders import Docx2txtLoader, PyMuPDFLoader
 from langchain_community.document_loaders import DirectoryLoader
 from langchain.text_splitter import RecursiveCharacterTextSplitter
 
+#the loader should not rerun when retieval is run it is creating duplicates
+
+
 def load_documents():
     loader_pdf = DirectoryLoader("../KB", glob="**/*.pdf", loader_cls=PyMuPDFLoader, show_progress=True)
     loader_docx = DirectoryLoader("../KB", glob="**/*.docx", loader_cls=Docx2txtLoader, show_progress=True)

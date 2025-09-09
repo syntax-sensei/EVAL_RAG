@@ -1,7 +1,6 @@
 from langchain_openai import OpenAIEmbeddings
 from langchain_chroma import Chroma
 from dotenv import load_dotenv
-from loader import load_documents
 
 load_dotenv()
 

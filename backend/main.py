@@ -1,7 +1,7 @@
 from fastapi import FastAPI, File, UploadFile
-from loader import load_documents
-from embed import embed_documents   
-from retrieval import retrieve_answer
+from RAG.loader import load_documents
+from RAG.embed import embed_documents
+from RAG.retrieval import retrieve_answer
 
 app = FastAPI()
 

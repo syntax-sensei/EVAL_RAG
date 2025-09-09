@@ -5,9 +5,6 @@ from langchain_openai import ChatOpenAI
 from embed import embed_documents
 from loader import load_documents
 
-#the loader should not rerun it is creating duplicates
-
-
 
 def retrieve_answer(query: str, retriever) -> str:
 
